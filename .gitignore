@@ -1,0 +1,36 @@
+# Model weights
+*.safetensors
+*.pt
+*.bin
+*.pth
+*.h5
+
+# Trainer checkpoints
+trainer_results/
+checkpoint/
+checkpoints/
+
+# HF datasets
+*.arrow
+amazon_dataset/
+data/
+datasets/
+
+# CSV datasets
+*.csv
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Cache files
+__pycache__/
+*.cache
+*.log
+
+# Tokenizer files
+tokenizer.json
+tokenizer_config.json
+special_tokens_map.json
+
+# Hugging Face model output folder
+distilbert_sentiment_model/
